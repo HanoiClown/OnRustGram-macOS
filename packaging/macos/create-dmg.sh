@@ -2,7 +2,7 @@
 set -euo pipefail
 
 BIN_PATH="${1:?Usage: create-dmg.sh <binary-path> <version> <arch-label>}"
-VERSION="${2:-1.2.0}"
+VERSION="${2:-1.2.1}"
 ARCH_LABEL="${3:-arm64}"
 
 if [[ ! -f "$BIN_PATH" ]]; then
